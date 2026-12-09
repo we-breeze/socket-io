@@ -14,7 +14,7 @@ members = ["macros", "protocol/engineioxide", "protocol/socketioxide"]
 resolver = "3"
 
 [dependencies]
-brz-http-server = { version = "=0.0.35", features = ["hyper"] }
+brz-http-server = { version = "=0.0.36", features = ["hyper"] }
 socket-io-macros = { path = "macros", version = "=0.0.9", package = "brz-socket-io-macros", optional = true }
 inventory = { version = "0.3", optional = true }
 engineioxide = { package = "brz-engineioxide", path = "protocol/engineioxide", version = "=0.17.7-brz.2" }
@@ -30,7 +30,7 @@ socketioxide-redis = { version = "=0.4.3", default-features = false, optional = 
 
 [dev-dependencies]
 brz-http-gateway = { version = "=0.2.13" }
-brz-http-server = { version = "=0.0.35", features = ["hyper", "macros"] }
+brz-http-server = { version = "=0.0.36", features = ["hyper", "macros"] }
 futures-util = { version = "0.3", features = ["sink"] }
 reqwest = { version = "0.12", default-features = false, features = ["json"] }
 serde = { version = "1", features = ["derive"] }
