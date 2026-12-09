@@ -196,6 +196,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "brz-ctx"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2f6776c17780edf98fd83b139098d529a6e7b9f671f46013f3e1d2e9e6ab7408"
+dependencies = [
+ "uuid",
+]
+
+[[package]]
 name = "brz-ds"
 version = "0.0.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -253,7 +262,7 @@ checksum = "6f67d25d9a75f5c3fc4ceb504326eaba241b7d952f88cdb63378bbaa6e8af789"
 dependencies = [
  "brz-http-cors",
  "brz-http-router",
- "brz-http-server",
+ "brz-http-server 0.0.33",
  "bytes",
  "http",
  "http-body-util",
@@ -286,6 +295,37 @@ dependencies = [
  "brz-ds",
  "brz-http-cors",
  "brz-http-router",
+ "brz-io",
+ "brz-json",
+ "bytes",
+ "form_urlencoded",
+ "futures-util",
+ "http",
+ "http-body-util",
+ "httparse",
+ "hyper",
+ "hyper-util",
+ "itoa",
+ "multer",
+ "percent-encoding",
+ "serde",
+ "serde_html_form",
+ "serde_json",
+ "thiserror",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "brz-http-server"
+version = "0.0.34"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6f1de32babc2471c9ca39c312c8989b90b38c37d7101eadae4f5135803e81d5f"
+dependencies = [
+ "brz-ctx",
+ "brz-ds",
+ "brz-http-cors",
+ "brz-http-router",
  "brz-http-server-macros",
  "brz-io",
  "brz-json",
@@ -311,9 +351,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server-macros"
-version = "0.0.33"
+version = "0.0.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6edfda90e57bc1615e9857ac526ff6df6fe493e2729c628d45c90037809cb55f"
+checksum = "e97197122ac09215937d97dfd104ae13160011918e3a2d22623c0b8d7a0a9cd2"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -373,7 +413,7 @@ version = "0.0.7"
 dependencies = [
  "brz-engineioxide",
  "brz-http-gateway",
- "brz-http-server",
+ "brz-http-server 0.0.34",
  "brz-metrics",
  "brz-socket-io-macros",
  "brz-socketioxide",
@@ -2472,6 +2512,17 @@ name = "utf8_iter"
 version = "1.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be"
+
+[[package]]
+name = "uuid"
+version = "1.29.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64"
+dependencies = [
+ "getrandom 0.4.3",
+ "js-sys",
+ "wasm-bindgen",
+]
 
 [[package]]
 name = "valuable"
