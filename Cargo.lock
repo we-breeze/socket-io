@@ -197,9 +197,9 @@ dependencies = [
 
 [[package]]
 name = "brz-ctx"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cdf5e48c1bcf27db56b9b5df27b785567d524f57518c16ad643ebe568f05e82c"
+checksum = "9d0ad749cd0f28d1cc1aba02df160f7e322c88da3e63c2fcd25de94803262645"
 dependencies = [
  "tokio",
  "uuid",
@@ -319,9 +319,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server"
-version = "0.0.36"
+version = "0.0.37"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7c3648736ea50277fa9d08b60bc3bd0e83a957c56af1eb5a73c8417c6fa331d9"
+checksum = "9aca0fb044f28b379d32524ca677de67942a6b5a13accf45eeee28982e95271c"
 dependencies = [
  "brz-ctx",
  "brz-ds",
@@ -353,9 +353,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server-macros"
-version = "0.0.36"
+version = "0.0.37"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a7de321514e111df8f076c146a648606a0d56611a69210e5f59e2ca4e0127642"
+checksum = "65da201cc54da4473a861965fd8e3e13250cbe4c62b9e34c39da42f1e634c35b"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -428,7 +428,7 @@ version = "0.0.10"
 dependencies = [
  "brz-engineioxide",
  "brz-http-gateway",
- "brz-http-server 0.0.36",
+ "brz-http-server 0.0.37",
  "brz-metrics",
  "brz-socket-io-macros",
  "brz-socketioxide",
