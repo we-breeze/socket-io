@@ -409,7 +409,7 @@ dependencies = [
 
 [[package]]
 name = "brz-socket-io"
-version = "0.0.7"
+version = "0.0.8"
 dependencies = [
  "brz-engineioxide",
  "brz-http-gateway",
@@ -434,7 +434,7 @@ dependencies = [
 
 [[package]]
 name = "brz-socket-io-macros"
-version = "0.0.7"
+version = "0.0.8"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
