@@ -207,9 +207,9 @@ dependencies = [
 
 [[package]]
 name = "brz-ds"
-version = "0.0.7"
+version = "0.0.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "35d3c5e94c046c4d6e243fc1819b7cbbeacee1ff8cd070cca0d52ab494e8bb4b"
+checksum = "d93fd430b8d4cd99be46d88815884e2b1e0dbb5e55c5d9a7a1e24fa6d706ddbd"
 dependencies = [
  "crossbeam-utils",
  "mimalloc",
@@ -257,13 +257,13 @@ dependencies = [
 
 [[package]]
 name = "brz-http-gateway"
-version = "0.2.13"
+version = "0.2.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6f67d25d9a75f5c3fc4ceb504326eaba241b7d952f88cdb63378bbaa6e8af789"
+checksum = "03c33431850a74ac6db1a719e4478a37de0dcebbbe9721d3d818c4e73d400aad"
 dependencies = [
  "brz-http-cors",
  "brz-http-router",
- "brz-http-server 0.0.33",
+ "brz-http-server",
  "bytes",
  "http",
  "http-body-util",
@@ -289,39 +289,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server"
-version = "0.0.33"
+version = "0.0.39"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb169fe4ae7562f30b7888f52fd233050dd0915e875241f3c8bc89d4c8fa5d2d"
-dependencies = [
- "brz-ds",
- "brz-http-cors",
- "brz-http-router",
- "brz-io",
- "brz-json",
- "bytes",
- "form_urlencoded",
- "futures-util",
- "http",
- "http-body-util",
- "httparse",
- "hyper",
- "hyper-util",
- "itoa",
- "multer",
- "percent-encoding",
- "serde",
- "serde_html_form",
- "serde_json",
- "thiserror",
- "tokio",
- "tracing",
-]
-
-[[package]]
-name = "brz-http-server"
-version = "0.0.37"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9aca0fb044f28b379d32524ca677de67942a6b5a13accf45eeee28982e95271c"
+checksum = "5482b610d969d1c0265fc492778cb6735cca09d03fea6a33713d812c6b9970f9"
 dependencies = [
  "brz-ctx",
  "brz-ds",
@@ -353,9 +323,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server-macros"
-version = "0.0.37"
+version = "0.0.39"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65da201cc54da4473a861965fd8e3e13250cbe4c62b9e34c39da42f1e634c35b"
+checksum = "b703b9bdf27b44cf52a9795c2dd8ad19d6d7ebb1cfb38ff35213e86aaf838f49"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -365,9 +335,9 @@ dependencies = [
 
 [[package]]
 name = "brz-io"
-version = "0.0.8"
+version = "0.0.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e49224e97f9e3095892330a671af79b2210eaf705a091873f381dfbef2f2c0a9"
+checksum = "62501a4e54c891da59a43512852cddcc18f6eb2c5d1c65cac44c66be70c0f121"
 dependencies = [
  "brz-ds",
  "elsa",
@@ -376,9 +346,9 @@ dependencies = [
 
 [[package]]
 name = "brz-json"
-version = "0.0.11"
+version = "0.0.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f08c252822a656f62ceb8e730eafb15ea76d2cac1e4dbae163c33614806e7612"
+checksum = "bf3a6779df65a7767f79eb6c123dd3835e047a9218aa1e57508d4fc6b60ca0f9"
 dependencies = [
  "brz-io",
  "brz-json-macros",
@@ -389,9 +359,9 @@ dependencies = [
 
 [[package]]
 name = "brz-json-macros"
-version = "0.0.11"
+version = "0.0.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67c33161a31f0c95295c2cef023172ce49dc93c1561cbda3aeddffdb797367b5"
+checksum = "85c135e090d24084acb4073ddbe6e4da5c8c1f3e6d6aaaf58068bc545986db80"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -411,15 +381,19 @@ dependencies = [
 
 [[package]]
 name = "brz-replay"
-version = "0.1.7"
+version = "0.1.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72020d4b34543cf5269cd0c1d16ac3201fd288262f4b10706c18d42c8fb5a30b"
+checksum = "1b3fc62d6a27119f1b8f976f0a53ed194c4b1f9337a2d863eb6a4bc746f226fc"
 dependencies = [
  "brz-ctx",
+ "brz-ds",
+ "chrono",
+ "futures-util",
  "serde",
  "serde_json",
  "sha2",
  "tokio",
+ "tracing",
 ]
 
 [[package]]
@@ -428,7 +402,7 @@ version = "0.0.11"
 dependencies = [
  "brz-engineioxide",
  "brz-http-gateway",
- "brz-http-server 0.0.37",
+ "brz-http-server",
  "brz-metrics",
  "brz-socket-io-macros",
  "brz-socketioxide",
@@ -543,6 +517,15 @@ dependencies = [
  "cfg-if",
  "cpufeatures 0.3.1",
  "rand_core 0.10.1",
+]
+
+[[package]]
+name = "chrono"
+version = "0.4.46"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5431821880927e54cba8ee9780c01a498b96e7ae3e8fc9916bdd85c073c1e8cb"
+dependencies = [
+ "num-traits",
 ]
 
 [[package]]
