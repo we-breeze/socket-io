@@ -257,9 +257,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-gateway"
-version = "0.2.26"
+version = "0.2.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4efa945eb194717ca3e76741e1a5b78537a53f031499291097421104a4918b3"
+checksum = "30df1eefe4afb899ad9f7aec59838c7a810ebf9165398eec1a442cada0fb6b27"
 dependencies = [
  "brz-http-cors",
  "brz-http-router",
@@ -289,9 +289,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server"
-version = "0.0.41"
+version = "0.0.42"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9f8411f009e59a77dae5b9c99ce0044ed279ea4b965c62dbfea3efcb3b57e3d5"
+checksum = "ecdde30f70d39206847c1a33afd72d80c33aad0ff23d30235a3db6d776d4ed7e"
 dependencies = [
  "brz-ctx",
  "brz-ds",
@@ -323,9 +323,9 @@ dependencies = [
 
 [[package]]
 name = "brz-http-server-macros"
-version = "0.0.41"
+version = "0.0.42"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cec45de2984750ca9826a8814c391b64ed201fb1aa40a1df7795cfa0c24726f7"
+checksum = "58969d457d51609ab6aabdbe87091bff71036d3a27a835fa8e0ee2d45435a4d4"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
